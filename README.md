@@ -1,14 +1,16 @@
 # Chan Zi Ling
 
-**Business Analyst | Business Analysis • Application Enhancement • Data & Technology**
+**Information Technology | Systems & Application Analysis • Data & Technology • Quality & Validation**
 
-I am a Business Analyst with professional experience in fintech, focusing on requirements analysis, application enhancement, business process analysis, and solution validation.
+I have professional experience in the fintech industry, working on application enhancement, system and process analysis, functional validation, and data-related activities.
 
-My experience includes analysing business and system requirements, reviewing workflows, validating application functionality and UI behaviour, and supporting UAT and system testing. I work closely with business stakeholders, designers, IT, QA teams, and external vendors throughout the solution delivery process.
+My experience includes reviewing business and system requirements, analysing application workflows and business rules, validating system functionality and UI behaviour, performing data consistency checks, and supporting User Acceptance Testing (UAT).
 
-With a technical foundation in SQL, Python, Power BI, Tableau, Excel, MySQL, and Figma, I am comfortable working across both business and technology teams.
+Throughout my professional experience, I have collaborated with business stakeholders, UI/UX designers, IT developers, QA teams, and external vendors to support application improvements and system delivery.
 
-This portfolio showcases selected professional projects and demonstrates how I approach requirements, analyse business processes, validate system behaviour, and support application improvements.
+With an academic background in Information Technology and practical exposure to fintech applications, I bring a combination of analytical thinking, technical understanding, attention to detail, and problem-solving skills. My technical foundation includes SQL, MySQL, Python, Power BI, Tableau, Excel, and Figma.
+
+This portfolio showcases selected professional projects and demonstrates my experience in system analysis, application enhancement, workflow evaluation, functional testing, and solution validation.
 
 > **Confidentiality Notice:** Company-specific information, confidential documents, internal data, and proprietary screenshots have been excluded or recreated using anonymised information for portfolio purposes.
 
@@ -105,7 +107,7 @@ Key areas included:
 
 **Bachelor of Information Technology (Hons)**
 INTI International University
-Major: Business Analysis
+Major: Business Analytics
 
 My academic background provided a foundation in business analysis, data analytics, databases, software development, and information technology.
 
@@ -141,15 +143,13 @@ Validating system behaviour against requirements, business rules, expected workf
 
 ## Career Interests
 
-I am particularly interested in opportunities involving:
+I am interested in opportunities involving:
 
-* Business Systems Analysis
-* IT & Application Analysis
-* Functional Analysis
-* Digital Transformation
-* Product & Application Enhancement
-* Data & Technology
-* AI-enabled Business Solutions
-* FinTech
-* HealthTech
-* Aviation Technology
+- Data Operations & Data Management
+- Data Quality & Data Validation
+- Application & System Operations
+- Quality Assurance & Functional Testing
+- Business Systems & Process Support
+- Digital Transformation
+- AI & Technology Solutions
+- FinTech, HealthTech & Aviation Technology
